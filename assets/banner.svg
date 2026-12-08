@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 340" width="1000" height="340" role="img" aria-label="Frank Xtrixzit, desarrollador de software">
+<defs>
+<pattern id="g" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#3be8ff" stroke-opacity=".08"/></pattern>
+<radialGradient id="v" cx="50%" cy="50%" r="70%"><stop offset="0" stop-color="#0b1a2e"/><stop offset="1" stop-color="#04070d"/></radialGradient>
+<clipPath id="t"><rect x="60" y="238" width="0" height="30"><animate attributeName="width" values="0;600;600;0" keyTimes="0;.45;.9;1" dur="7s" repeatCount="indefinite"/></rect></clipPath>
+<filter id="gl" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="1000" height="340" fill="url(#v)"/><rect width="1000" height="340" fill="url(#g)"/>
+<rect y="0" width="1000" height="3" fill="#3be8ff" opacity=".35"><animate attributeName="y" values="0;337;0" dur="6s" repeatCount="indefinite"/></rect>
+<g fill="none" stroke-width="3" filter="url(#gl)"><path d="M14 54V14h40M946 14h40v40M986 286v40h-40M54 326H14v-40"><animate attributeName="stroke" values="#3be8ff;#ff3d6e;#ffc83d;#38f0a0;#b57cff;#3be8ff" dur="15s" repeatCount="indefinite"/></path></g>
+<text x="60" y="64" font-family="'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="15" letter-spacing="5" fill="#7f97b3">J.A.R.V.I.S.  ·  PERFIL DE DESARROLLADOR</text>
+<text x="60" y="148" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="76" font-weight="800" letter-spacing="4" fill="#e8f4ff">FRANK</text>
+<text x="60" y="224" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="76" font-weight="800" letter-spacing="4" filter="url(#gl)"><animate attributeName="fill" values="#3be8ff;#ff3d6e;#ffc83d;#38f0a0;#b57cff;#3be8ff" dur="15s" repeatCount="indefinite"/>XTRIXZIT</text>
+<g clip-path="url(#t)"><text x="60" y="262" font-family="'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="20" fill="#9ccbe8">&gt; apps Android · web seguras · móvil</text></g>
+<rect x="60" y="246" width="10" height="20" fill="#3be8ff" opacity="0"><animate attributeName="opacity" values="0;1;0" dur=".9s" repeatCount="indefinite"/></rect>
+<g transform="translate(790 170)" filter="url(#gl)">
+<circle r="140" fill="none" stroke-width="2" stroke-dasharray="2 9" opacity=".6"><animate attributeName="stroke" values="#3be8ff;#ff3d6e;#ffc83d;#38f0a0;#b57cff;#3be8ff" dur="15s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="60s" repeatCount="indefinite"/></circle>
+<circle r="118" fill="none" stroke-width="6" stroke-dasharray="80 26 16 26"><animate attributeName="stroke" values="#3be8ff;#ff3d6e;#ffc83d;#38f0a0;#b57cff;#3be8ff" dur="15s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="24s" repeatCount="indefinite"/></circle>
+<circle r="92" fill="none" stroke-width="3" stroke-dasharray="10 8"><animate attributeName="stroke" values="#3be8ff;#ff3d6e;#ffc83d;#38f0a0;#b57cff;#3be8ff" dur="15s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="16s" repeatCount="indefinite"/></circle>
+<circle r="68" fill="#06101c" stroke-width="2"><animate attributeName="stroke" values="#3be8ff;#ff3d6e;#ffc83d;#38f0a0;#b57cff;#3be8ff" dur="15s" repeatCount="indefinite"/></circle>
+<g stroke-width="9" stroke-linecap="round"><animate attributeName="stroke" values="#3be8ff;#ff3d6e;#ffc83d;#38f0a0;#b57cff;#3be8ff" dur="15s" repeatCount="indefinite"/><path d="M0 -50v-14M0 50v14M-50 0h-14M50 0h14M-35 -35l-10 -10M35 35l10 10M35 -35l10 -10M-35 35l-10 10"/></g>
+<circle r="26" fill="#fff"><animate attributeName="r" values="24;29;24" dur="2.4s" repeatCount="indefinite"/></circle>
+</g></svg>

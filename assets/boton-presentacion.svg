@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 74" width="520" height="74" role="img" aria-label="Abrir presentación interactiva">
+<defs><linearGradient id="s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<clipPath id="c"><path d="M18 4H516V54L496 70H4V22Z"/></clipPath>
+<filter id="gl" x="-20%" y="-60%" width="140%" height="220%"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<g filter="url(#gl)"><path d="M18 4H516V54L496 70H4V22Z" fill-opacity=".14" stroke-width="2.5"><animate attributeName="stroke" values="#3be8ff;#ff3d6e;#ffc83d;#38f0a0;#b57cff;#3be8ff" dur="15s" repeatCount="indefinite"/><animate attributeName="fill" values="#3be8ff;#ff3d6e;#ffc83d;#38f0a0;#b57cff;#3be8ff" dur="15s" repeatCount="indefinite"/></path></g>
+<g clip-path="url(#c)"><rect x="-200" y="0" width="160" height="74" fill="url(#s)" transform="skewX(-20)"><animate attributeName="x" values="-200;700" dur="3.2s" repeatCount="indefinite"/></rect></g>
+<circle cx="30" cy="37" r="6"><animate attributeName="fill" values="#3be8ff;#ff3d6e;#ffc83d;#38f0a0;#b57cff;#3be8ff" dur="15s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;.3;1" dur="1.4s" repeatCount="indefinite"/></circle>
+<text x="270" y="45" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="17" font-weight="700" letter-spacing="2" fill="#e8f4ff">ABRIR PRESENTACIÓN INTERACTIVA ▸</text></svg>
