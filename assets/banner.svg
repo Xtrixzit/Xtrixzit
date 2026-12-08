@@ -8,10 +8,10 @@
 <rect width="1000" height="340" fill="url(#v)"/><rect width="1000" height="340" fill="url(#g)"/>
 <rect y="0" width="1000" height="3" fill="#3be8ff" opacity=".35"><animate attributeName="y" values="0;337;0" dur="6s" repeatCount="indefinite"/></rect>
 <g fill="none" stroke-width="3" filter="url(#gl)"><path d="M14 54V14h40M946 14h40v40M986 286v40h-40M54 326H14v-40"><animate attributeName="stroke" values="#3be8ff;#ff3d6e;#ffc83d;#38f0a0;#b57cff;#3be8ff" dur="15s" repeatCount="indefinite"/></path></g>
-<text x="60" y="64" font-family="'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="15" letter-spacing="5" fill="#7f97b3">J.A.R.V.I.S.  ·  PERFIL DE DESARROLLADOR</text>
+<text x="60" y="64" font-family="'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="15" letter-spacing="5" fill="#7f97b3">PERFIL PROFESIONAL  ·  DESARROLLO DE SOFTWARE</text>
 <text x="60" y="148" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="76" font-weight="800" letter-spacing="4" fill="#e8f4ff">FRANK</text>
 <text x="60" y="224" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="76" font-weight="800" letter-spacing="4" filter="url(#gl)"><animate attributeName="fill" values="#3be8ff;#ff3d6e;#ffc83d;#38f0a0;#b57cff;#3be8ff" dur="15s" repeatCount="indefinite"/>XTRIXZIT</text>
-<g clip-path="url(#t)"><text x="60" y="262" font-family="'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="20" fill="#9ccbe8">&gt; apps Android · web seguras · móvil</text></g>
+<g clip-path="url(#t)"><text x="60" y="262" font-family="'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="20" fill="#9ccbe8">&gt; Android  ·  Web  ·  Móvil</text></g>
 <rect x="60" y="246" width="10" height="20" fill="#3be8ff" opacity="0"><animate attributeName="opacity" values="0;1;0" dur=".9s" repeatCount="indefinite"/></rect>
 <g transform="translate(790 170)" filter="url(#gl)">
 <circle r="140" fill="none" stroke-width="2" stroke-dasharray="2 9" opacity=".6"><animate attributeName="stroke" values="#3be8ff;#ff3d6e;#ffc83d;#38f0a0;#b57cff;#3be8ff" dur="15s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="60s" repeatCount="indefinite"/></circle>
