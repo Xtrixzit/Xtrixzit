@@ -4,8 +4,6 @@
 text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace}
 @media (prefers-color-scheme: light){.bg{fill:#fbf8f6}.pn{fill:#fffdfc;stroke:#e2dcd8}.fg{fill:#1b1b1f}.mu{fill:#6b6b74}.dim{fill:#a5a0a0}
 .rd{fill:#c8101c}.rd2{fill:#e9a2a6}.rdt{fill:#c8101c}.ln{stroke:#e2dcd8}.rl{stroke:#c8101c}}
-@keyframes p{0%,100%{opacity:.25}50%{opacity:1}}.b{animation:p 3s ease-in-out infinite}
-@keyframes f{from{transform:translateY(-230px)}to{transform:translateY(300px)}}.r{animation:f linear infinite}
-@keyframes u{0%,8%{opacity:0}22%,88%{opacity:var(--o)}100%{opacity:0}}.u{opacity:0;animation:u 7s ease-out infinite}
+@keyframes p{0%,100%{opacity:.25}50%{opacity:1}}
 @keyframes c{0%,49%{opacity:1}50%,100%{opacity:0}}.cur{animation:c 1s steps(1) infinite}
 </style><rect class="pn" x=".5" y=".5" width="489" height="169" rx="10"/><rect class="rd" x="24" y="26" width="9" height="9"/><text class="rdt" x="42" y="35" font-size="16" font-weight="700">hanpi</text><text class="dim" x="466" y="35" font-size="12" text-anchor="end">privado</text><line class="ln" x1="24" y1="50" x2="466" y2="50"/><text class="fg" x="24" y="78" font-size="12.5">Sistema web de salud con datos clínicos cifrados,</text><text class="fg" x="24" y="98" font-size="12.5">cédula electrónica y cumplimiento de la LOPDP.</text><rect class="ln" x="24" y="116" width="107" height="22" rx="3" fill="none"/><text class="mu" x="33" y="131" font-size="11">ASP.NET Core</text><rect class="ln" x="138.8" y="116" width="62" height="22" rx="3" fill="none"/><text class="mu" x="147.8" y="131" font-size="11">SQLite</text><rect class="ln" x="209.20000000000002" y="116" width="55" height="22" rx="3" fill="none"/><text class="mu" x="218.20000000000002" y="131" font-size="11">xUnit</text><text class="dim" x="24" y="158" font-size="11">$ # repositorio privado</text></svg>
