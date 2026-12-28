@@ -1,0 +1,32 @@
+{
+  "login": "Xtrixzit",
+  "name": "FRANK",
+  "tagline": "Desarrollador de software que crea apps Android, sistemas web seguros y apps móviles",
+  "location": "UISEK, Ecuador · ES / EN",
+  "about": [
+    ["HEAD → main", "feat: Alcancía Móvil, finanzas personales con Expo y React Native", "reciente"],
+    ["", "feat: HANPI, sistema de salud con datos clínicos cifrados (LOPDP)", ""],
+    ["", "feat: Recetario con asistente culinario de IA (Gemini)", ""],
+    ["", "feat: Pacto Nocturno, juego social Android con 80 cartas", ""],
+    ["", "init: desarrollador de software, UISEK, Ecuador", "origen"]
+  ],
+  "projects": [
+    {"file": "card-pacto-nocturno.svg", "name": "pacto-nocturno", "visibility": "Public",
+     "desc": ["Juego social para Android (+18) con 80 cartas", "originales y jerga adaptada por región. Sin conexión."],
+     "tags": ["Kotlin", "Compose"], "color": "#7F52FF"},
+    {"file": "card-recetario.svg", "name": "recetario", "visibility": "Public",
+     "desc": ["Recetas, despensa y costos de producción, con", "asistente culinario de inteligencia artificial."],
+     "tags": ["Kotlin", "Room", "Firebase", "Gemini"], "color": "#7F52FF"},
+    {"file": "card-hanpi.svg", "name": "hanpi", "visibility": "Privado",
+     "desc": ["Sistema web de salud con datos clínicos cifrados,", "cédula electrónica y cumplimiento de la LOPDP."],
+     "tags": ["C#", "ASP.NET Core", "SQLite", "xUnit"], "color": "#9B4F96"},
+    {"file": "card-alcancia.svg", "name": "alcancia-movil", "visibility": "Privado",
+     "desc": ["Finanzas personales con presupuestos mensuales", "e importación y exportación en CSV."],
+     "tags": ["TypeScript", "React Native", "Expo"], "color": "#3178C6"}
+  ],
+  "links": [
+    {"file": "link-github.svg", "label": "GitHub", "icon": "GitHub"},
+    {"file": "link-presentacion.svg", "label": "Presentación", "icon": null}
+  ],
+  "stack": ["Kotlin", "Compose", "Android", "Firebase", "Gemini", "C#", ".NET", "SQLite", "TypeScript", "React", "Expo", "Git"]
+}

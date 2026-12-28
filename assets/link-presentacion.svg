@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 56" width="490" height="56" role="img" aria-label="Presentación"><style>
+.pn{fill:#101013;stroke:#2a2a30}.fg{fill:#ececee}.mu{fill:#8b8b95}.dim{fill:#55555e}
+.rd{fill:#e5202b}.rdt{fill:#ff4752}.ln{stroke:#2a2a30}.rl{stroke:#e5202b}.ic{fill:#ececee}
+.l0{fill:#e5202b}.l1{fill:#d8d8de}.l2{fill:#e8837f}.l3{fill:#9c1119}.l4{fill:#5a0d12}.l5{fill:#3a3a42}
+text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace}
+@media (prefers-color-scheme: light){.pn{fill:#fffdfc;stroke:#e2dcd8}.fg{fill:#1b1b1f}.mu{fill:#6b6b74}.dim{fill:#a5a0a0}
+.rd{fill:#c8101c}.rdt{fill:#c8101c}.ln{stroke:#e2dcd8}.rl{stroke:#c8101c}.ic{fill:#1b1b1f}
+.l0{fill:#c8101c}.l1{fill:#b9b4b4}.l2{fill:#e9a2a6}.l3{fill:#8a0d16}.l4{fill:#4a0a10}.l5{fill:#d6d0d0}}
+@keyframes k{0%{opacity:0}7%,84%{opacity:1}93%,100%{opacity:0}}
+.k{animation:k 12s ease-in-out infinite both}
+@keyframes c{0%,49%{opacity:1}50%,100%{opacity:0}}.cur{animation:c 1s steps(1) infinite}
+@media (prefers-reduced-motion: reduce){.k,.cur{animation:none}}
+</style><rect class="pn" x=".5" y=".5" width="489" height="55" rx="10"/><rect class="rd" x="26" y="19" width="10" height="10"/><rect class="rd" x="39" y="19" width="10" height="10" opacity=".6"/><rect class="rd" x="26" y="32" width="10" height="10" opacity=".6"/><rect class="rd" x="39" y="32" width="10" height="10" opacity=".3"/><text class="fg" x="64" y="34" font-size="15" font-weight="700">Presentación</text><text class="rdt" x="462" y="34" font-size="16" font-weight="700" text-anchor="end">→</text></svg>

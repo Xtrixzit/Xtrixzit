@@ -1,0 +1,33 @@
+name: Actualizar tarjetas del perfil
+
+on:
+  schedule:
+    - cron: "0 6 * * *"   # todos los días, 01:00 hora de Ecuador
+  workflow_dispatch:
+  push:
+    branches: ["main"]
+    paths: ["profile.config.json", "scripts/**", "assets/avatar.json"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-cards
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generar tarjetas con datos reales de GitHub
+        env:
+          # Opcional: crea el secreto PROFILE_TOKEN (PAT con read:user) para contar también repos privados.
+          GH_TOKEN: ${{ secrets.PROFILE_TOKEN || github.token }}
+        run: python3 scripts/build_profile.py
+      - name: Guardar cambios
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets
+          git diff --cached --quiet || git commit -m "chore: actualizar tarjetas del perfil" && git push
